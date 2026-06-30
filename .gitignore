@@ -1,0 +1,8 @@
+# Ignore Terraform state and temporary files
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Ignore zip files and installers
+*.zip
+awscliv2_zip/
